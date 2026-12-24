@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مبدل WebP</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAL/klEQVR4nO2dW2wU1xnH/7s2GOM7xmuDL9wDgUBMuJgCDYnalDZUlYLUoNoiLW2kpH2oClVbtepLk/YhrVTxVKEoCS+1qyS8VIFKJApRSEixwREUUgc5BYMNjg2xd43vt+2DPcPOeq67M3u+M/P9nnxmdnbOfue33zln5sw6BMEUNvbERdch6Aw0lIdEnTvjJ2bh6JNJITNyIpZOXryW0dM3dyJerD6y18u6MHMpauo9bfe1XonoyZtaicey0cVKSrdFdPXNzMSzks7Jt5Fxh3TaxC0RXXkTp+KxbHRx2l7pipi2gEbysXhy46T90pEwLQH15EuuOEsnP3baNFUJUzrITtZj8fyHnfZ1KmLYaSVYvuCS2K5GExin13wd2WrV5bJ4wcGq3e1mQtsZkOVjErHKhnYzoS0BWT5GDzckdDwGTD4Zyxds7IwLzbAUMNlilo9JxkxCqyxoKiDLx9glVQkNBTQ7iOVj9DDzwsgn22NAxWqWjzFD8cPueFBXQKOul+Vj7GAkoV4WtMyAvHaPSQcrf+YIaNRXc/ZjnGDkS7JfphmQu14mHeyMBzUC8sNDTCZI9MwwA3L2Y9zAKguqAnL2YzKJ4ptuBuSZL+MFel6ZTkK4+2XcwMyjMMDdLyOGwsae+JwMyJMPxguMJiMprQdkGLdgARmhZMsw/ovVR0RXQVqKmnpFV8GUbNEVMIPFSx8lhlRFDCVmQCoTEBbPO0SLmOwYuTEgy+ct1OJLSkBqwfErlOJMRkBKQQkCVOJNRkAmmJCYBdv5NooePMuIVVxj9RHhcZUiA4oOkqzIEDfhAlp9S2UIImWs4id6LChcQDNYPnegHEfSAjL+hwVkhEJiFszoozc+o9ydpgILSBCziQH1xQVOYQEJ4WRG6hcReQxIhFQvh4i+jJIuLCAjFBaQAOlmMZmzIAvICIUFFIxb2UvWLMgCMkJhARmhsICMUFhARigsoGDcupMh6x0RFpARCgtIgHSzl6zZD2ABGcGwgERINYvJnP0AXo5FCkWmID2mygISxExEv4inwAJaIPLhbb/JpgePAU1QMpCsN/plgAU0IFk6ltAbWEAdjGRjCd2HBWSEwgImYecXpRj3YAETsCsXS+geLOAsTqViCd2BBURwn8mlQOAFDPIjkRQItIAsj3gCK6Cb8rHIqRNYAd2GJUyNQArolSwsoXMCJ6DXkrCEzgiUgJmSgyW0T2AEZCloEggBRcjHwtvD9wKKFIEltMbXAlIQgEIdKONrAanAEhrjWwGpNTq1+lDBlwJSbWyq9RKJ7wTkRpYLXwkog3wy1DGT+EZAmRpWprp6jS8ElLFBZayzF0gvoMwNKXPd3UJ6AWUn6BJKLWDQG88PSCugn+Tz02dxipQC+rHB/PiZ7CCdgH5uKD9/NiOk+4HKIPxoY5CQLgMy/oK0gEHskryAchyFC2jVpVIOngxYxU/0kEa4gHZgCVNDhriRmIQUNfXyD0MKQHT2AyTJgIx/ISMghW9jkKASbzICAnSC4ncoxZmUgACt4PgRavElMQlJxsk/7WPsQU08BZICKrCI6UNVPAXSAipQDyKTOuTGgEywYAEZobCAjFBYQEYoLCAjFClmwYmEFx8TXQXSTN97UXQVHCGFgCydfRJjJYOMpAVk8dJDiR9lEcmOAVk+96AcS5ICUg6YrFCNKTkBqQbKD1CMLSkBKQbIb1CLMRkBqQXGz1CKNQkBKQUkKFCJuXABqQQiiFCIvXABmWAjVEAK38CgI7oNQoWNPfHEDbH6yF4AKGrqPe31ydP98N8qW4M3N/9ALR+89BZO9n6ueU3bnsOoyCkAANyfHMPyD/6M6fiDj/z4ohX459aDavm5y2/jnZ62lOqzL7IOf699Vi3v/OQY2gatV3OvyVuMll0/0903Pj2F3vFBtES78EbnRZzrv5lS3czI1J0SPbek7oJbop1I/PbUFVdr9tfkFqvyAUBBdg7W52ufL0k+pjna6Xo902F+OAtVC4qwv2IDTm77IX676gnRVXKV8EBDeUjIiV1I/dGJUVwbvKuWd5RoZUqWS29bXcIxN4b70Ts2mHa90uV4VytK3n0Jpe+9jG80v4brw33qvl+vehx7Fq1w9Xwiu2GpMyAAnE/IWJsKliAn/GB9xY5Z2abicYxPT81uq1H3h0MhbCuqUsstxLLfdDyOT2N38Ptr72m2N1TWiqmQB5BeDWOH5ugt/KjqMQAz3dVjRUvx7/5bAIDtswJ+NtiDsalJbCuuwvbiB8I9nB9BYXZOwntpBdxWXIXnq7dhR3E1ynMKMBWfRsdIP969246/3TyPu+NDlvV7OrIWh1fsxiMF5RiaGseZe//DS+1n0DUas/0ZW2NdmvJDeYttH0udORlQGSAqA0bqJEujdLH52fPV8V5LtFPNlInjwuTuODGb/m71Ezi9/cd4dslG1OQWIyechYVZ87A+P4JfrNiFcztfxKOFS0zrdqhqCxprD2BrUSUWhLNROm8hvr9kI96v+wmW55bY/5Ah7SgpbvAyyhhNbsMAIGoc6AbJ4zal291eVI3wbMOd7+/UiKq8ZkeCgAOTY7g2NDOe3F+xAb9a+ThCmOm+j7SdwrIzr2DD2aM4NTvLLpufh8baA1gQNu5E6isfxcFLb2HZmVfw3OW3MTw1AQCI5OTjr+v32f6MWworNeX2oXu2j6XMQEN5yHQMKEsWTMxc24urEQI0XW1ztBPN0Vua1wDaDHgh2qlenjm8Yre6/UT3FRzvbMXA5BjujA7gSNu/1H2VCwrx3fJ1hvV69VYLTvZ+joHJMbzT04bXOi+o+54sXWmZBcOhEDYXLsUf1z6l2d54+5LpcdQw80j361vU1HtaFvmAGcG+V/4wAKBkXi7W5C1W5eoeu6+Ot74Y/gqrF5airrgaFTkFqMktVt9DkTg/ez4eKShXtx9YugkHlm4yPPfGggqc6L6qu+9sX4em/HHfTfx8+U61vLloCTpG+uccd6hqCw5VbdF9z79cP4sP+24Y1ocyeteWVQEHGsrnXJSWheRx4K6SZdg6O7s93/9gX3N/J1YvLMWmwgo8WbpSc0xLdGagXzIv19G5C7JyDPf1T4xoyn0Tw5pycbb1ucanp3BvfAjN0S680XURHydJLSvKsM9wAKNkwVh9ZG8m7oqkw38GujEyNYHcrHkAgEPVW5CfPR+A9tJKc7QTDZW1yA6F8dNlder2qXgcF2dnmsnSHL1xDn9ofz+leiXLnFyOTY7qHne8qxVH/nsqpXNSw+rOmmYMmMnJiJu3fybi02iN3VbLGwsq1L8Ts2PiWDHxNVfuf6lOEAYnx/HZ/R5137fLHkK2+VDZkN0ly7TlRcs15U9jd1J6X7fJ9ENLiZ6ZRlamSzJ6t9BGpiZw5f6Xarl96B6+SuoGgbkXoI92nFP/Xpdfhlc37seavFLkhLNQuaAQO4pr8JtVe/DR117AIpMu+4WaOjwdWYuC7Bzsi6zD89Vb1X0f9t3QHf/5CTvrCuZ0wUZjQepd8XkdAVtjtzEZn9Zsa4l24jtlazXbkuU90X0Va/PK8MuVX0cIwDMV6/FMxXrd84Zg3Gn8485lNNYemLP97viQb7pYI4ySVnIva9m3eCmdm6n/QrRLs8oFAFqS7iAAMxOROdt05P3TFx/gqebX0XTnMq4P92F0ehKj05PoGOnHR30deLn9DHZ9ckw3oyoc72pFw6U30Rq7jdHpSfRPjOBE91V8s/l1zf1dkXjd/Vr5Y/j1zdQyLdHr0YKOFwIauaI3x7A9uvZqPEj5qX2/k0n5jDAU0GxGzBLKj5fy6WHkk2kGTD4o0WqWUF68ls9O16tg2QWzhP6CknxAigtSWUI5ybR8drAloJ7FLKFciJDPzp012xmQJZQXqvIBJtcBjTBaMZNuKjaDrxWmhqgu18magpQWH4iQUIFlNMfLnsNt+YAUBVQwumecWKZ8/5ixh502TXUlVdrLr+xkQwWWUR6ctF86y/hcWf9ntpKaRZQLp+2V7hpSVxegOhUxEZYy86TTJm4tXvZkBbTVsyUyLHANKlaJwO1V854uwXfykBNLmXmc9DpePa6RkWdAZH3ajvH+OaGM/yICy0ifTD6c9n/blRneS7NILQAAAABJRU5ErkJggg==" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <style>
+    :root, :root[data-theme="dark"] {
+      --bg: #070b14;
+      --bg-grad: radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.14), transparent 36%),
+                 radial-gradient(circle at 85% 0%, rgba(16, 185, 129, 0.12), transparent 34%),
+                 #070b14;
+      --panel: rgba(15, 23, 42, 0.78);
+      --card: rgba(30, 41, 59, 0.65);
+      --border: rgba(148, 163, 184, 0.18);
+      --border-strong: rgba(56, 189, 248, 0.55);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #0ea5e9;
+      --accent-2: #10b981;
+      --accent-glow: rgba(14, 165, 233, 0.28);
+      --danger: #f43f5e;
+      --warn: #f59e0b;
+      --checker-a: #1e293b;
+      --checker-b: #0f172a;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    :root[data-theme="light"] {
+      --bg: #eef2f7;
+      --bg-grad: radial-gradient(circle at 15% 10%, rgba(14, 165, 233, 0.14), transparent 38%),
+                 radial-gradient(circle at 85% 0%, rgba(16, 185, 129, 0.12), transparent 35%),
+                 #eef2f7;
+      --panel: rgba(255, 255, 255, 0.85);
+      --card: rgba(248, 250, 252, 0.92);
+      --border: rgba(15, 23, 42, 0.12);
+      --border-strong: rgba(2, 132, 199, 0.6);
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-2: #059669;
+      --accent-glow: rgba(2, 132, 199, 0.22);
+      --danger: #e11d48;
+      --warn: #d97706;
+      --checker-a: #e2e8f0;
+      --checker-b: #f8fafc;
+      --shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Vazirmatn", Tahoma, system-ui, sans-serif;
+      background: var(--bg-grad);
+      color: var(--text);
+      padding: 28px 18px 60px;
+    }
+    .app { max-width: 1120px; margin: 0 auto; }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 16px 22px;
+      border-radius: 22px;
+      background: var(--panel);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .logo-img {
+      width: 54px; height: 54px; border-radius: 16px;
+      box-shadow: 0 10px 24px var(--accent-glow);
+      flex-shrink: 0;
+      display: block;
+    }
+    .brand p { margin: 0; font-size: 14px; font-weight: 700; color: var(--text); }
+    .controls-top { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .workspace { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      background: var(--panel);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .panel-title {
+      margin: 0 0 16px;
+      font-size: 14px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .field { margin-bottom: 16px; }
+    .field:last-child { margin-bottom: 0; }
+    .field-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 7px; }
+    label { font-size: 13px; color: var(--muted); font-weight: 600; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+      background: rgba(14, 165, 233, 0.14); color: var(--accent);
+    }
+    input[type="number"], select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+    }
+    input[type="number"]:focus, select:focus { border-color: var(--border-strong); }
+    input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer; }
+
+    .dropzone {
+      border: 2px dashed var(--border);
+      border-radius: 22px;
+      padding: 36px 20px;
+      text-align: center;
+      cursor: pointer;
+      background: var(--card);
+      transition: 0.2s;
+      margin-bottom: 16px;
+    }
+    .dropzone:hover, .dropzone.drag {
+      border-color: var(--border-strong);
+      background: rgba(14, 165, 233, 0.08);
+      transform: translateY(-1px);
+    }
+    .drop-icon {
+      width: 56px; height: 56px; margin: 0 auto 12px; border-radius: 18px;
+      background: rgba(14, 165, 233, 0.14); color: var(--accent);
+      display: grid; place-items: center; font-size: 26px; font-weight: 700;
+    }
+    .dropzone strong { display: block; font-size: 15.5px; margin-bottom: 5px; }
+    .dropzone span { font-size: 12.5px; color: var(--muted); }
+
+    .toolbar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 14px 16px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      margin-bottom: 16px;
+    }
+    .metrics { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+    .metrics b { color: var(--text); }
+    .savings { color: var(--accent-2); font-weight: 800; }
+
+    .btn {
+      border: 1px solid transparent;
+      border-radius: 12px;
+      padding: 10px 15px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #2563eb);
+      color: #fff;
+      box-shadow: 0 8px 20px var(--accent-glow);
+    }
+    .btn-primary:hover:not(:disabled) { filter: brightness(1.08); }
+    .btn-ghost { background: var(--card); color: var(--text); border-color: var(--border); }
+    .btn-ghost:hover:not(:disabled) { border-color: var(--border-strong); }
+    .btn-warn {
+      background: rgba(245, 158, 11, 0.14);
+      color: var(--warn);
+      border-color: rgba(245, 158, 11, 0.32);
+    }
+
+    .progress-wrap {
+      display: none;
+      padding: 14px 16px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      margin-bottom: 16px;
+    }
+    .progress-head { display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 8px; }
+    .track { height: 9px; border-radius: 999px; background: rgba(148, 163, 184, 0.2); overflow: hidden; }
+    .fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: width 0.2s; }
+
+    .notice {
+      display: none;
+      padding: 12px 14px;
+      border-radius: 14px;
+      font-size: 12.5px;
+      line-height: 1.65;
+      margin-bottom: 16px;
+      border: 1px solid rgba(244, 63, 94, 0.35);
+      background: rgba(244, 63, 94, 0.12);
+      color: #fda4af;
+    }
+    :root[data-theme="light"] .notice { color: #9f1239; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .img-card {
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .thumb-box {
+      position: relative;
+      height: 148px;
+      background: repeating-conic-gradient(var(--checker-a) 0% 25%, var(--checker-b) 0% 50%) 50% / 16px 16px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+    .thumb-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .rm-btn {
+      position: absolute; top: 8px; left: 8px;
+      width: 28px; height: 28px; border-radius: 9px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(15, 23, 42, 0.72); color: #fff;
+      font-size: 16px; line-height: 1; cursor: pointer;
+    }
+    .rm-btn:hover { background: var(--danger); }
+    .card-body { padding: 12px; }
+    .card-name {
+      font-size: 12.5px; font-weight: 700;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .card-meta {
+      margin-top: 6px; display: flex; align-items: center; justify-content: space-between;
+      font-size: 11.5px; color: var(--muted);
+    }
+    .badge {
+      padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700;
+      background: rgba(148, 163, 184, 0.16); color: var(--muted);
+    }
+    .badge.done { background: rgba(16, 185, 129, 0.16); color: var(--accent-2); }
+    .badge.err { background: rgba(244, 63, 94, 0.16); color: var(--danger); }
+    .badge.work { background: rgba(14, 165, 233, 0.18); color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <img class="logo-img" src="data:image/png;base64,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" alt="لوگو" />
+        <p>آره، ما عکس‌ها رو به WebP تبدیل می‌کنیم.</p>
+      </div>
+      <div class="controls-top">
+        <button id="themeBtn" class="btn btn-ghost" type="button">حالت روشن</button>
+        <button id="resetTopBtn" class="btn btn-warn" type="button">ریست کامل</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="panel">
+        <div class="panel-title">
+          <span>تنظیمات</span>
+          <span class="pill">WebP</span>
+        </div>
+
+        <div class="field">
+          <div class="field-head">
+            <label for="quality">کیفیت</label>
+            <span id="qualityVal" class="pill">85%</span>
+          </div>
+          <input id="quality" type="range" min="10" max="100" value="85" />
+        </div>
+
+        <div class="field">
+          <label for="maxWidth">حداکثر عرض (پیکسل)</label>
+          <input id="maxWidth" type="number" min="0" placeholder="خالی = اصلی" />
+        </div>
+
+        <div class="field">
+          <label for="bgMode">پس‌زمینه</label>
+          <select id="bgMode">
+            <option value="transparent" selected>شفاف (Transparent)</option>
+            <option value="#ffffff">سفید (#FFFFFF)</option>
+            <option value="#000000">مشکی (#000000)</option>
+          </select>
+        </div>
+      </aside>
+
+      <main class="panel">
+        <div id="notice" class="notice"></div>
+
+        <div id="dropZone" class="dropzone">
+          <input id="fileInput" type="file" accept="image/*" multiple hidden />
+          <div class="drop-icon">+</div>
+          <strong>عکس‌ها را بکشید یا انتخاب کنید</strong>
+          <span>JPG, PNG, WebP, GIF, BMP</span>
+        </div>
+
+        <div id="toolbar" class="toolbar">
+          <div class="metrics">
+            <span>تعداد: <b id="count">0</b></span>
+            <span>حجم: <b id="totalSize">0 B</b></span>
+            <span id="savings" class="savings"></span>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button id="clearBtn" class="btn btn-ghost" type="button">پاک کردن</button>
+            <button id="convertBtn" class="btn btn-primary" type="button">تبدیل و ZIP</button>
+          </div>
+        </div>
+
+        <div id="progressWrap" class="progress-wrap">
+          <div class="progress-head">
+            <span id="progressText">در حال تبدیل...</span>
+            <span id="progressPct">0%</span>
+          </div>
+          <div class="track"><div id="progressBar" class="fill"></div></div>
+        </div>
+
+        <div id="cards" class="cards"></div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const root = document.documentElement;
+    const themeBtn = document.getElementById('themeBtn');
+    const resetTopBtn = document.getElementById('resetTopBtn');
+    const dropZone = document.getElementById('dropZone');
+    const fileInput = document.getElementById('fileInput');
+    const toolbar = document.getElementById('toolbar');
+    const cardsEl = document.getElementById('cards');
+    const noticeEl = document.getElementById('notice');
+    const qualityEl = document.getElementById('quality');
+    const qualityVal = document.getElementById('qualityVal');
+    const maxWidthEl = document.getElementById('maxWidth');
+    const bgModeEl = document.getElementById('bgMode');
+    const clearBtn = document.getElementById('clearBtn');
+    const convertBtn = document.getElementById('convertBtn');
+    const progressWrap = document.getElementById('progressWrap');
+    const progressText = document.getElementById('progressText');
+    const progressPct = document.getElementById('progressPct');
+    const progressBar = document.getElementById('progressBar');
+    const countEl = document.getElementById('count');
+    const totalSizeEl = document.getElementById('totalSize');
+    const savingsEl = document.getElementById('savings');
+
+    let items = [];
+
+    function showNotice(msg) {
+      noticeEl.textContent = msg;
+      noticeEl.style.display = 'block';
+    }
+    function hideNotice() {
+      noticeEl.style.display = 'none';
+      noticeEl.textContent = '';
+    }
+
+    function syncThemeText() {
+      themeBtn.textContent = root.getAttribute('data-theme') === 'dark' ? 'حالت روشن' : 'حالت تیره';
+    }
+    syncThemeText();
+
+    themeBtn.addEventListener('click', () => {
+      root.setAttribute('data-theme', root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+      syncThemeText();
+    });
+
+    qualityEl.addEventListener('input', () => { qualityVal.textContent = qualityEl.value + '%'; });
+
+    function resetAll() {
+      items.forEach(x => URL.revokeObjectURL(x.previewUrl));
+      items = [];
+      qualityEl.value = 85;
+      qualityVal.textContent = '85%';
+      maxWidthEl.value = '';
+      bgModeEl.value = 'transparent';
+      savingsEl.textContent = '';
+      progressWrap.style.display = 'none';
+      progressBar.style.width = '0%';
+      progressPct.textContent = '0%';
+      hideNotice();
+      render();
+    }
+    resetTopBtn.addEventListener('click', resetAll);
+
+    dropZone.addEventListener('click', () => fileInput.click());
+    ['dragenter', 'dragover'].forEach(ev => {
+      dropZone.addEventListener(ev, e => { e.preventDefault(); dropZone.classList.add('drag'); });
+    });
+    ['dragleave', 'drop'].forEach(ev => {
+      dropZone.addEventListener(ev, e => { e.preventDefault(); dropZone.classList.remove('drag'); });
+    });
+    dropZone.addEventListener('drop', e => addFiles([...e.dataTransfer.files].filter(f => f.type.startsWith('image/'))));
+    fileInput.addEventListener('change', e => {
+      addFiles([...e.target.files].filter(f => f.type.startsWith('image/')));
+      fileInput.value = '';
+    });
+
+    function fmt(bytes) {
+      if (!bytes) return '0 B';
+      const units = ['B', 'KB', 'MB', 'GB'];
+      const i = Math.floor(Math.log(bytes) / Math.log(1024));
+      return (bytes / Math.pow(1024, i)).toFixed(2) + ' ' + units[i];
+    }
+
+    function addFiles(files) {
+      for (const file of files) {
+        items.push({
+          id: Math.random().toString(36).slice(2, 10),
+          file,
+          previewUrl: URL.createObjectURL(file),
+          newSize: null,
+          state: 'ready',
+          label: 'آماده'
+        });
+      }
+      savingsEl.textContent = '';
+      render();
+    }
+
+    window.removeItem = function(id) {
+      const idx = items.findIndex(x => x.id === id);
+      if (idx !== -1) {
+        URL.revokeObjectURL(items[idx].previewUrl);
+        items.splice(idx, 1);
+      }
+      render();
+    };
+
+    clearBtn.addEventListener('click', () => {
+      items.forEach(x => URL.revokeObjectURL(x.previewUrl));
+      items = [];
+      savingsEl.textContent = '';
+      progressWrap.style.display = 'none';
+      render();
+    });
+
+    function render() {
+      if (!items.length) {
+        toolbar.style.display = 'none';
+        cardsEl.innerHTML = '';
+        return;
+      }
+      toolbar.style.display = 'flex';
+      countEl.textContent = items.length;
+      totalSizeEl.textContent = fmt(items.reduce((s, x) => s + x.file.size, 0));
+
+      cardsEl.innerHTML = items.map(x => `
+        <div class="img-card">
+          <div class="thumb-box">
+            <img src="${x.previewUrl}" alt="" />
+            <button class="rm-btn" type="button" onclick="removeItem('${x.id}')" title="حذف">×</button>
+          </div>
+          <div class="card-body">
+            <div class="card-name" title="${x.file.name}">${x.file.name}</div>
+            <div class="card-meta">
+              <span>${fmt(x.file.size)}${x.newSize !== null ? ' → ' + fmt(x.newSize) : ''}</span>
+              <span class="badge ${x.state}">${x.label}</span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toWebP(blob, quality, maxWidth, bgMode) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        const url = URL.createObjectURL(blob);
+        img.onload = () => {
+          URL.revokeObjectURL(url);
+          let w = img.naturalWidth, h = img.naturalHeight;
+          if (maxWidth > 0 && w > maxWidth) {
+            h = Math.round(h * (maxWidth / w));
+            w = maxWidth;
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = w; canvas.height = h;
+          const ctx = canvas.getContext('2d');
+          if (bgMode !== 'transparent') {
+            ctx.fillStyle = bgMode;
+            ctx.fillRect(0, 0, w, h);
+          }
+          ctx.drawImage(img, 0, 0, w, h);
+          canvas.toBlob(b => b ? resolve(b) : reject(new Error('toBlob failed')), 'image/webp', quality);
+        };
+        img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('load failed')); };
+        img.src = url;
+      });
+    }
+
+    convertBtn.addEventListener('click', async () => {
+      if (!items.length) return;
+      if (typeof JSZip === 'undefined') {
+        showNotice('JSZip لود نشده است.');
+        return;
+      }
+      hideNotice();
+
+      convertBtn.disabled = true;
+      clearBtn.disabled = true;
+      resetTopBtn.disabled = true;
+      progressWrap.style.display = 'block';
+
+      const quality = Number(qualityEl.value) / 100;
+      const maxWidth = Number(maxWidthEl.value) || 0;
+      const bgMode = bgModeEl.value;
+      const zip = new JSZip();
+      const used = new Set();
+
+      let origTotal = 0, outTotal = 0, okCount = 0;
+
+      for (let i = 0; i < items.length; i++) {
+        const it = items[i];
+        it.state = 'work';
+        it.label = 'تبدیل...';
+        const pct = Math.round(((i + 1) / items.length) * 100);
+        progressText.textContent = `تبدیل (${i + 1}/${items.length}): ${it.file.name}`;
+        progressPct.textContent = pct + '%';
+        progressBar.style.width = pct + '%';
+        render();
+
+        try {
+          const webpBlob = await toWebP(it.file, quality, maxWidth, bgMode);
+          it.newSize = webpBlob.size;
+          it.state = 'done';
+          it.label = 'انجام شد';
+          origTotal += it.file.size;
+          outTotal += webpBlob.size;
+          okCount++;
+
+          const base = it.file.name.replace(/\.[^/.]+$/, '');
+          let name = base + '.webp';
+          let n = 1;
+          while (used.has(name)) name = `${base}_${n++}.webp`;
+          used.add(name);
+          zip.file(name, webpBlob);
+        } catch (e) {
+          console.error(e);
+          it.state = 'err';
+          it.label = 'خطا';
+        }
+        render();
+      }
+
+      if (okCount > 0) {
+        progressText.textContent = 'ساخت ZIP...';
+        const zipBlob = await zip.generateAsync({ type: 'blob' });
+        const dl = URL.createObjectURL(zipBlob);
+        const a = document.createElement('a');
+        a.href = dl;
+        a.download = `webp-${Date.now()}.zip`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(dl), 4000);
+
+        if (origTotal > 0) {
+          const diff = Math.round(((origTotal - outTotal) / origTotal) * 100);
+          savingsEl.textContent = `خروجی: ${fmt(outTotal)} (${diff >= 0 ? diff + '% کاهش' : Math.abs(diff) + '% افزایش'})`;
+        }
+        progressText.textContent = 'ZIP دانلود شد.';
+      } else {
+        progressText.textContent = 'تبدیلی انجام نشد.';
+      }
+
+      convertBtn.disabled = false;
+      clearBtn.disabled = false;
+      resetTopBtn.disabled = false;
+    });
+  </script>
+</body>
+</html>
